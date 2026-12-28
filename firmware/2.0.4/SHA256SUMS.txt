@@ -1,0 +1,6 @@
+2f5abc6f041bb5d779f4af3dffd4dd455c51c160b96a52cd0e69f18b17ce9b19  SmartBMS-Sim-28-2.0.4-factory.bin
+d4a4f5943388a00c992228a1b1d4194808fb17897ac9ea080caad864757a0c34  SmartBMS-Sim-28-2.0.4-ota.bin
+09e2db379a3b1c49d1752cc977fc30cf83e0f77a7d4375be107fe4cc61e8ec99  SmartBMS-Sim-35-ST7796-2.0.4-factory.bin
+1e96a8c3ca4ce8a99ad58c81eab31e6812d2e3f90684528ce735fed42c06e66a  SmartBMS-Sim-35-ST7796-2.0.4-ota.bin
+a4e3dc7895c7844c0d93b2c5ed63f1a898d449ee4c5604103921c1db2991cbca  SmartBMS-Sim-node-2.0.4-factory.bin
+98725a91f8550ea8461b81d2b9e8c839854f0f98bd130c53a7b646ced5b90837  SmartBMS-Sim-node-2.0.4-ota.bin
